@@ -228,9 +228,8 @@ jekyll-archives:
     tag: /tags/:name/
     category: /categories/:name/
 
-# Exclude tag and category archive pages from sitemap
-# (these pages use noindex, so they should not be in the sitemap)
-sitemap:
-  exclude:
-      - /tags/*
-          - /categories/*
+# Tag and category pages use noindex (_includes/metadata-hook.html), so they
+# are kept out of the sitemap: the /tags/ and /categories/ tabs set
+# `sitemap: false` in their front matter, and the generated archive pages are
+# excluded by _plugins/sitemap-exclude-archives.rb. jekyll-sitemap has no
+# `exclude` setting in _config.yml.
