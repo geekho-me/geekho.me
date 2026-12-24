@@ -6,7 +6,7 @@ categories: [automation, infrastructure]
 tags: [iot, pg2400p, powerline, python, tp-link]
 description: "Python script to automate soft reboots of the TP-Link PG2400P G.hn2400 Powerline adapter. Reverse-engineered from its web GUI using Wireshark, with MD5 authentication and handling for intermittent connectivity dropouts."
 keywords: ["automation", "pg2400p", "powerline", "python", "reboot", "script", "tp-link", "webgui"]
-image: /assets/img/2025-10-30/powerline-header-1230x630.webp
+image: /assets/img/2025-10-30/pg2400p-isometric-1200x630.webp
 image_alt: "TP-Link PG2400P G.hn2400 Powerline Kit"
 comments: true
 ---
