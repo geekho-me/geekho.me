@@ -4,6 +4,14 @@ All notable changes to geekho.me. Earlier entries were rebuilt from the git hist
 
 ## Unreleased
 
+### Changed
+
+- New header images for all six posts: isometric drawings of each device in one
+  matching style, replacing the pixel-art ones. All are 1200x630, the 40:21
+  shape the theme crops to; the NanoKVM Pro and PG2400P images were 1230x630
+  and lost their edges. The old files stay in place so existing links and
+  social previews keep working.
+
 ### Fixed
 
 - Empty page titles on the Tags, Categories, Archives and About pages
