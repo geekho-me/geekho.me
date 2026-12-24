@@ -6,7 +6,7 @@ categories: [how-to, infrastructure]
 tags: [how-to, infrastructure, ups, raspberry-pi]
 description: "Step-by-step guide to monitoring an APC Smart-UPS 1500 using a Raspberry Pi and Network UPS Tools (NUT). Includes hardware setup, Modbus configuration, and compiling NUT from source."
 keywords: ["APC Smart-UPS", "Raspberry Pi", "NUT", "Network UPS Tools", "UPS monitoring", "Modbus", "Linux", "infrastructure"]
-image: /assets/img/2025-08-12/apc-smartups-1500-social-1200x630.webp
+image: /assets/img/2025-08-12/apc-smartups-1500-isometric-1200x630.webp
 image_alt: "How to monitor APC Smart-UPS 1500"
 comments: true
 ---
