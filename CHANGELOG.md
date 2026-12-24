@@ -2,7 +2,7 @@
 
 All notable changes to geekho.me. Earlier entries were rebuilt from the git history.
 
-## Unreleased
+## 2026-12-24
 
 ### Changed
 
@@ -12,6 +12,8 @@ All notable changes to geekho.me. Earlier entries were rebuilt from the git hist
   and lost their edges. The old files stay in place so existing links and
   social previews keep working.
 
+## 2026-12-17
+
 ### Fixed
 
 - Empty page titles on the Tags, Categories, Archives and About pages
@@ -20,11 +22,6 @@ All notable changes to geekho.me. Earlier entries were rebuilt from the git hist
   titles need. The layout is now the Chirpy 7.6.0 one, plus the
   external-links script. This also makes `theme_mode: light` work again: the
   old copy set `data-mode`, but Chirpy 7 reads `data-bs-theme`.
-
-## 2026-12-17
-
-### Fixed
-
 - Tag and category pages are now actually left out of `sitemap.xml`. The
   `sitemap: exclude:` block added on 2026-04-15 was never read (jekyll-sitemap
   has no such setting, and its YAML was mis-indented), so the sitemap kept
